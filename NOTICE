@@ -1,0 +1,11 @@
+NOTICE
+======
+
+This repository is a community preservation fork of stanford-oval/storm
+(original README preserved at docs/README-upstream*).
+
+Original project: https://github.com/stanford-oval/storm
+Original license: MIT (preserved unchanged; see LICENSE)
+
+This fork is maintained for legacy-compatibility and preservation purposes.
+All credit for the original work belongs to the upstream authors and contributors.
